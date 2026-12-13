@@ -1,0 +1,18 @@
+{
+  "platform": "telegram",
+  "chat": "@fintaxa_explains",
+  "slug": "standartnye-vychety",
+  "published_at": "2026-12-13 22:39",
+  "message_ids": [21, 22, 23],
+  "post_links": [
+    "https://t.me/fintaxa_explains/21",
+    "https://t.me/fintaxa_explains/22",
+    "https://t.me/fintaxa_explains/23"
+  ],
+  "post_text": "История №6 «Куда пропал вычет?» — стандартные вычеты НДФЛ: на детей, для льготных категорий и за ГТО. Тремя сообщениями: фото + подпись (msg 21, 1018 симв.), текст (msg 22, 2087 симв.), текст (msg 23, 2430 симв.).",
+  "image": "images/Финтакса и Лукерья Петровна.png",
+  "source_material": "posts/2026-12-13_standartnye-vychety_tg_part1.txt + _tg_part2.txt + _tg_part3.txt",
+  "script": "scripts/tg_publish_story6.ps1",
+  "same_as_vk": "published/2026-12-13_2239_vk.json",
+  "same_as_site": "published/2026-12-13_2239_site.json"
+}

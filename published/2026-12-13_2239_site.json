@@ -1,0 +1,13 @@
+{
+  "platform": "site",
+  "site_url": "https://fintaxa.ru",
+  "slug": "propavshiy-vychet",
+  "page_hash": "index.html#/story/propavshiy-vychet",
+  "published_at": "2026-12-13 22:39",
+  "post_text": "История №6 «Финтакса и пропавший вычет» — добавлена на сайт разделом #/story/propavshiy-vychet; обновлены карточка в списке историй и «Свежая история» на главной; пересобран artifact.html; сайт выгружен на fintaxa.ru (HTTP 200, index.html 75 299 байт, story-6.webp 203 438 байт).",
+  "image": "site/assets/img/story-6.webp (из images/Финтакса и Лукерья Петровна.png)",
+  "artifact_note": "artifact.html пересобран, но на claude.ai не публиковался — нужен вход в claude.ai; сайт fintaxa.ru уже содержит историю №6.",
+  "source_material": "drafts/2026-12-13_standartnye-vychety.md",
+  "same_as_tg": "published/2026-12-13_2239_telegram.json",
+  "same_as_vk": "published/2026-12-13_2239_vk.json"
+}

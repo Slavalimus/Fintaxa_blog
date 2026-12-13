@@ -12,7 +12,8 @@
     "story/nalogi-ne-strashno": "Налоги — это не страшно — Финтакса",
     "story/pyat-stavok-ndfl": "Пять ступенек налога — Финтакса",
     "story/vychety-lukerya-petrovna": "Государство возвращает! История про вычеты — Финтакса",
-    "story/porfiriy-ipoteka-vychet": "Финтакса и ипотека Порфирия Сергеевича — Финтакса"
+    "story/porfiriy-ipoteka-vychet": "Финтакса и ипотека Порфирия Сергеевича — Финтакса",
+    "story/propavshiy-vychet": "Финтакса и пропавший вычет — Финтакса"
   };
 
   var views = document.querySelectorAll(".view");
