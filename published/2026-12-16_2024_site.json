@@ -1,0 +1,13 @@
+{
+  "platform": "site",
+  "site_url": "https://fintaxa.ru",
+  "slug": "prodazha-avto",
+  "page_hash": "index.html#/story/prodazha-avto",
+  "published_at": "2026-12-16 20:24",
+  "post_text": "История №7 «Финтакса и ласточка Арнольда Вениаминовича» — добавлена на сайт разделом #/story/prodazha-avto; обновлены карточка в списке историй и «Свежая история» на главной; пересобран artifact.html; сайт выгружен на fintaxa.ru (HTTP 200, index.html 88 167 байт, story-7.webp 195 564 байт).",
+  "image": "site/assets/img/story-7.webp (из images/Финтакса и АрнольдВен.png)",
+  "artifact_note": "artifact.html пересобран, но на claude.ai не публиковался — сайт fintaxa.ru уже содержит историю №7.",
+  "source_material": "drafts/2026-12-16_prodazha-imushchestva.md",
+  "same_as_tg": "published/2026-12-16_2024_telegram.json",
+  "same_as_vk": "published/2026-12-16_2024_vk.json"
+}

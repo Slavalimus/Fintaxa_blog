@@ -13,7 +13,8 @@
     "story/pyat-stavok-ndfl": "Пять ступенек налога — Финтакса",
     "story/vychety-lukerya-petrovna": "Государство возвращает! История про вычеты — Финтакса",
     "story/porfiriy-ipoteka-vychet": "Финтакса и ипотека Порфирия Сергеевича — Финтакса",
-    "story/propavshiy-vychet": "Финтакса и пропавший вычет — Финтакса"
+    "story/propavshiy-vychet": "Финтакса и пропавший вычет — Финтакса",
+    "story/prodazha-avto": "Финтакса и ласточка Арнольда Вениаминовича — Финтакса"
   };
 
   var views = document.querySelectorAll(".view");

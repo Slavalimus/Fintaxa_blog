@@ -1,0 +1,17 @@
+{
+  "platform": "telegram",
+  "chat": "@fintaxa_explains",
+  "slug": "prodazha-imushchestva",
+  "published_at": "2026-12-16 20:24",
+  "message_ids": [24, 25],
+  "post_links": [
+    "https://t.me/fintaxa_explains/24",
+    "https://t.me/fintaxa_explains/25"
+  ],
+  "post_text": "История №7 «Финтакса и ласточка Арнольда Вениаминовича» — налог и вычет при продаже автомобиля: срок владения 3 года, вычет 250 000 ₽ или расходы на покупку, декларация даже при нулевом налоге. Двумя сообщениями: фото + подпись (msg 24, 956 симв.), текст (msg 25, 3251 симв.).",
+  "image": "images/Финтакса и АрнольдВен.png",
+  "source_material": "posts/2026-12-16_prodazha-imushchestva_tg_part1.txt + _tg_part2.txt",
+  "script": "scripts/tg_publish_story7.ps1 (фото), scripts/tg_publish_story7_part2.ps1 (текст)",
+  "same_as_vk": "published/2026-12-16_2024_vk.json",
+  "same_as_site": "published/2026-12-16_2024_site.json"
+}
